@@ -1,0 +1,25 @@
+{
+  "name": "versos-ia",
+  "version": "1.0.0",
+  "description": "Generador de versos narrados para mundos imaginarios con APIs gratuitas de texto y voz.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "sena",
+    "ia",
+    "versos",
+    "poesia",
+    "texto-a-voz",
+    "groq",
+    "fetch",
+    "taller"
+  ],
+  "author": "Juan Diego (SENA)",
+  "license": "MIT",
+  "dependencies": {
+    "object-hash": "^3.0.0"
+  }
+}
