@@ -1,0 +1,43 @@
+Comando: npm publish --dry-run   (con .gitignore renombrado a .gitignore.off)
+
+Salida:
+npm notice
+npm notice package: versos-ia@1.0.0
+npm notice Tarball Contents
+npm notice 458B .env
+npm notice 990B .env.example
+npm notice 41B .gitignore.off
+npm notice 4.3kB PROMPT.md
+npm notice 11.4kB README.md
+npm notice 283B data/mundo_62ed257a.json
+npm notice 275B data/mundo_1741c97d.json
+npm notice 207B data/mundo_96189a72.json
+npm notice 228B evidencias/01-validacion-cantidad-argumentos.txt
+npm notice 240B evidencias/02-validacion-argumento-vacio.txt
+npm notice 261B evidencias/03-validacion-sentimientos-repetidos.txt
+npm notice 446B evidencias/04-mundo2-verso-guardado-audio-pendiente.txt
+npm notice 1.6kB evidencias/08-dry-run-con-gitignore.txt
+npm notice 230B evidencias/09-error-401-clave-invalida.txt
+npm notice 240B evidencias/10-error-404-modelo-inexistente.txt
+npm notice 465B evidencias/11-error-400-terminos-voz.txt
+npm notice 299B evidencias/12-error-sin-conexion-url.txt
+npm notice 87B evidencias/13-dry-run-sin-gitignore.txt
+npm notice 483B package.json
+npm notice 3.7kB src/index.js
+npm notice 2.7kB src/mundo.js
+npm notice 3.8kB src/verso.js
+npm notice 3.5kB src/voz.js
+npm notice 120B versos/mundo_62ed257a.txt
+npm notice 111B versos/mundo_1741c97d.txt
+npm notice Tarball Details
+npm notice name: versos-ia
+npm notice version: 1.0.0
+npm notice filename: versos-ia-1.0.0.tgz
+npm notice package size: 12.5 kB
+npm notice unpacked size: 36.4 kB
+npm notice shasum: 985ce303a1b198c05fae3598eaca3050a63780ab
+npm notice integrity: sha512-LM6gwa/km280g[...]5wtyF41AiTG4g==
+npm notice total files: 25
+npm notice
+npm notice Publishing to https://registry.npmjs.org/ with tag latest and default access (dry-run)
++ versos-ia@1.0.0

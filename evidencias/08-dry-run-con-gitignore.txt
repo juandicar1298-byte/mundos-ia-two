@@ -1,0 +1,36 @@
+Comando: npm publish --dry-run   (con .gitignore)
+
+Salida:
+npm warn gitignore-fallback No .npmignore file found, using .gitignore for file exclusion. Consider creating a .npmignore file to explicitly control published files.
+npm notice
+npm notice package: versos-ia@1.0.0
+npm notice Tarball Contents
+npm notice 990B .env.example
+npm notice 4.3kB PROMPT.md
+npm notice 11.4kB README.md
+npm notice 228B evidencias/01-validacion-cantidad-argumentos.txt
+npm notice 240B evidencias/02-validacion-argumento-vacio.txt
+npm notice 261B evidencias/03-validacion-sentimientos-repetidos.txt
+npm notice 446B evidencias/04-mundo2-verso-guardado-audio-pendiente.txt
+npm notice 225B evidencias/08-dry-run-con-gitignore.txt
+npm notice 230B evidencias/09-error-401-clave-invalida.txt
+npm notice 240B evidencias/10-error-404-modelo-inexistente.txt
+npm notice 465B evidencias/11-error-400-terminos-voz.txt
+npm notice 299B evidencias/12-error-sin-conexion-url.txt
+npm notice 483B package.json
+npm notice 3.7kB src/index.js
+npm notice 2.7kB src/mundo.js
+npm notice 3.8kB src/verso.js
+npm notice 3.5kB src/voz.js
+npm notice Tarball Details
+npm notice name: versos-ia
+npm notice version: 1.0.0
+npm notice filename: versos-ia-1.0.0.tgz
+npm notice package size: 11.4 kB
+npm notice unpacked size: 33.5 kB
+npm notice shasum: 2b489795995908df41ac6428247e501741ea4b35
+npm notice integrity: sha512-0cGArV2pI8fKg[...]BWZNXv5jMlBjQ==
+npm notice total files: 17
+npm notice
+npm notice Publishing to https://registry.npmjs.org/ with tag latest and default access (dry-run)
++ versos-ia@1.0.0

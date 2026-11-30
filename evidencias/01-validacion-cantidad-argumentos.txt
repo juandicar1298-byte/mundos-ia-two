@@ -1,0 +1,8 @@
+Comando: npm start
+
+Salida:
+
+Deben llegar exactamente 5 argumentos (situación, mundo y 3 sentimientos) y llegaron 0.
+Uso: npm start -- "<situación>" "<mundo>" <sentimiento1> <sentimiento2> <sentimiento3>
+
+Código de salida: 1

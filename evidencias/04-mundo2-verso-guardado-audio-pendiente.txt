@@ -1,0 +1,8 @@
+Comando: npm start -- "Un eclipse eterno congela los mares de cristal" "Umbra, un reino subterráneo iluminado por hongos que cantan" soledad asombro valentía
+
+Salida:
+Paso 1: mundo guardado en data/mundo_1741c97d.json
+Paso 2: verso guardado en versos/mundo_1741c97d.txt
+Error: debes aceptar los términos del modelo de voz en la consola de Groq (https://console.groq.com/playground?model=canopylabs%2Forpheus-v1-english).
+
+Código de salida: 1

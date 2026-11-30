@@ -1,0 +1,7 @@
+Comando: npm start -- "Prueba de modelo inexistente" "Mundo de prueba dos" calma duda asombro
+
+Salida:
+Paso 1: mundo guardado en data/mundo_c1cc12d0.json
+Error: el modelo o la URL no existen. Revisa tu configuración.
+
+Código de salida: 1

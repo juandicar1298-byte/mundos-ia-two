@@ -1,0 +1,8 @@
+Comando: npm start -- "Una tormenta" "Aerópolis" nostalgia Miedo miedo
+
+Salida:
+
+Los 3 sentimientos deben ser distintos (sin distinguir mayúsculas).
+Uso: npm start -- "<situación>" "<mundo>" <sentimiento1> <sentimiento2> <sentimiento3>
+
+Código de salida: 1

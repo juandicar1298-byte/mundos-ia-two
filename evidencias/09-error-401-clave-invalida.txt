@@ -1,0 +1,7 @@
+Comando: npm start -- "Prueba de clave inválida" "Mundo de prueba uno" calma duda asombro
+
+Salida:
+Paso 1: mundo guardado en data/mundo_025a0d03.json
+Error: la API key no es válida. Revisa tu archivo .env.
+
+Código de salida: 1

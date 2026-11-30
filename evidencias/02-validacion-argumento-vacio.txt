@@ -1,0 +1,8 @@
+Comando: npm start -- "Una tormenta" "   " nostalgia miedo esperanza
+
+Salida:
+
+El argumento 2 está vacío o solo tiene espacios.
+Uso: npm start -- "<situación>" "<mundo>" <sentimiento1> <sentimiento2> <sentimiento3>
+
+Código de salida: 1
