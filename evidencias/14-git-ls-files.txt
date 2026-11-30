@@ -1,0 +1,26 @@
+Comando: git ls-files
+
+Salida:
+.env.example
+.gitignore
+PROMPT.md
+README.md
+evidencias/01-validacion-cantidad-argumentos.txt
+evidencias/02-validacion-argumento-vacio.txt
+evidencias/03-validacion-sentimientos-repetidos.txt
+evidencias/04-mundo2-verso-guardado-audio-pendiente.txt
+evidencias/08-dry-run-con-gitignore.txt
+evidencias/09-error-401-clave-invalida.txt
+evidencias/10-error-404-modelo-inexistente.txt
+evidencias/11-error-400-terminos-voz.txt
+evidencias/12-error-sin-conexion-url.txt
+evidencias/13-dry-run-sin-gitignore.txt
+evidencias/README.md
+package-lock.json
+package.json
+src/index.js
+src/mundo.js
+src/verso.js
+src/voz.js
+
+El archivo .env no aparece: no está en el repositorio.
